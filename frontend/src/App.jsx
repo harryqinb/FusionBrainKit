@@ -1,11 +1,5 @@
 import React from 'react';
-
-const moods = [
-  'inspired',
-  'restless',
-  'curious',
-  'quietly confident'
-];
+import { moodPalette } from './lib/moodPalette';
 
 export function App() {
   return (
@@ -25,13 +19,19 @@ export function App() {
         />
       </section>
       <section style={{ marginTop: '1rem', display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-        {moods.map(mood => (
+        {moodPalette.map(mood => (
           <button
-            key={mood}
+            key={mood.label}
             type="button"
-            style={{ borderRadius: '0.5rem', padding: '0.85rem 1.25rem', border: '1px solid #dcdde3' }}
+            style={{
+              borderRadius: '0.5rem',
+              padding: '0.85rem 1.25rem',
+              border: '1px solid #dcdde3',
+              background: mood.color,
+              color: '#fff'
+            }}
           >
-            {mood}
+            {mood.label}
           </button>
         ))}
       </section>

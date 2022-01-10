@@ -1,0 +1,9 @@
+[interface]
+name = "AuroraForge"
+theme = "midnight"
+accent = "#5a5fef"
+layout = "stacked"
+
+[cli]
+defaultMood = "curious"
+restoreJournal = true
